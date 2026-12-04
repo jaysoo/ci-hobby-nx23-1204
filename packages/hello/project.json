@@ -1,0 +1,17 @@
+{
+  "name": "hello",
+  "targets": {
+    "lint": {
+      "command": "echo lint ok",
+      "cache": true
+    },
+    "test": {
+      "command": "echo test ok",
+      "cache": true
+    },
+    "build": {
+      "command": "echo build ok",
+      "cache": true
+    }
+  }
+}
